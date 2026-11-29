@@ -1,0 +1,237 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="500000" stepsPS="1000000" NLsteps="100000" reaStep="500000" animate="0" >
+
+<item itemtype="Voltage Source" CircId="Vin" mainComp="false" Show_id="true" Show_Val="true" Pos="-856,-520" rotation="0" hflip="1" vflip="1" label="Uвх" ShowProp="MaxValue" Running="true" Value_Volt="12 V" MaxValue="25 V" MinValue="5 V" />
+
+<item itemtype="Node" CircId="n_vin" mainComp="false" Pos="-800,-504" />
+
+<item itemtype="Inductor" CircId="L1" mainComp="false" Show_id="true" Show_Val="true" Pos="-720,-504" rotation="0" hflip="1" vflip="1" label="L1" ShowProp="Inductance" Inductance="470 µH" Resistance="0.1 Ω" InitVolt="0 A" ReaStep="0 ns" />
+
+<item itemtype="Node" CircId="n_sw" mainComp="false" Pos="-672,-504" />
+
+<item itemtype="Mosfet" CircId="Q1" mainComp="false" Show_id="true" Show_Val="false" Pos="-680,-456" rotation="0" hflip="1" vflip="1" label="VT1" P_Channel="false" Depletion="false" RDSon="0.05 Ω" Threshold="1.5 V" />
+
+<item itemtype="Capacitor" CircId="Cc" mainComp="false" Show_id="true" Show_Val="true" Pos="-632,-504" rotation="0" hflip="1" vflip="1" label="C2" ShowProp="Capacitance" Capacitance="10 µF" Resistance="1 µΩ" InitVolt="0 V" ReaStep="0 ns" />
+
+<item itemtype="Node" CircId="n_x" mainComp="false" Pos="-592,-504" />
+
+<item itemtype="Inductor" CircId="L2" mainComp="false" Show_id="true" Show_Val="true" Pos="-592,-456" rotation="90" hflip="1" vflip="1" label="L2" ShowProp="Inductance" Inductance="470 µH" Resistance="0.1 Ω" InitVolt="0 A" ReaStep="0 ns" />
+
+<item itemtype="Diode" CircId="D1" mainComp="false" Show_id="true" Show_Val="false" Pos="-552,-504" rotation="0" hflip="1" vflip="1" label="VD1" Model="Diode Default" Threshold="0.7 V" MaxCurrent="10 A" Resistance="0.05 Ω" BrkDownV="0 V" SatCurrent="48.5782 nA" EmCoef="2" />
+
+<item itemtype="Node" CircId="n_o1" mainComp="false" Pos="-504,-504" />
+
+<item itemtype="Capacitor" CircId="Co" mainComp="false" Show_id="true" Show_Val="true" Pos="-504,-456" rotation="90" hflip="1" vflip="1" label="C3" ShowProp="Capacitance" Capacitance="100 µF" Resistance="1 µΩ" InitVolt="0 V" ReaStep="0 ns" />
+
+<item itemtype="Node" CircId="n_o2" mainComp="false" Pos="-448,-504" />
+
+<item itemtype="Resistor" CircId="RL" mainComp="false" Show_id="true" Show_Val="true" Pos="-448,-456" rotation="90" hflip="1" vflip="1" label="Rн" ShowProp="Resistance" Resistance="1 kΩ" />
+
+<item itemtype="Node" CircId="n_o3" mainComp="false" Pos="-392,-504" />
+
+<item itemtype="Resistor" CircId="R1" mainComp="false" Show_id="true" Show_Val="true" Pos="-392,-456" rotation="90" hflip="1" vflip="1" label="R5" ShowProp="Resistance" Resistance="91 kΩ" />
+
+<item itemtype="Node" CircId="n_fb" mainComp="false" Pos="-392,-416" />
+
+<item itemtype="Resistor" CircId="R2" mainComp="false" Show_id="true" Show_Val="true" Pos="-392,-376" rotation="90" hflip="1" vflip="1" label="R6" ShowProp="Resistance" Resistance="10 kΩ" />
+
+<item itemtype="Voltimeter" CircId="VM" mainComp="false" Show_id="true" Show_Val="true" Pos="-328,-552" rotation="0" hflip="1" vflip="1" label="Uвых"  />
+
+<item itemtype="Ground" CircId="GND1" mainComp="false" Show_id="false" Show_Val="false" Pos="-672,-408" rotation="0" hflip="1" vflip="1" label="GND1"  />
+
+<item itemtype="Ground" CircId="GND2" mainComp="false" Show_id="false" Show_Val="false" Pos="-592,-408" rotation="0" hflip="1" vflip="1" label="GND2"  />
+
+<item itemtype="Ground" CircId="GND3" mainComp="false" Show_id="false" Show_Val="false" Pos="-504,-408" rotation="0" hflip="1" vflip="1" label="GND3"  />
+
+<item itemtype="Ground" CircId="GND4" mainComp="false" Show_id="false" Show_Val="false" Pos="-448,-408" rotation="0" hflip="1" vflip="1" label="GND4"  />
+
+<item itemtype="Ground" CircId="GND5" mainComp="false" Show_id="false" Show_Val="false" Pos="-296,-496" rotation="0" hflip="1" vflip="1" label="GND5"  />
+
+<item itemtype="Ground" CircId="GND6" mainComp="false" Show_id="false" Show_Val="false" Pos="-392,-328" rotation="0" hflip="1" vflip="1" label="GND6"  />
+
+<item itemtype="Lm555" CircId="U1" mainComp="false" Show_id="true" Show_Val="false" Pos="-744,-344" rotation="0" hflip="1" vflip="1" label="DA1 LM555" idLabPos="-12,44" labelrot="0" />
+
+<item itemtype="Node" CircId="n_v2" mainComp="false" Pos="-800,-392" />
+
+<item itemtype="Node" CircId="n_v3" mainComp="false" Pos="-688,-392" />
+
+<item itemtype="Node" CircId="n_v4" mainComp="false" Pos="-656,-392" />
+
+<item itemtype="Ground" CircId="GND7" mainComp="false" Show_id="false" Show_Val="false" Pos="-728,-352" rotation="0" hflip="1" vflip="1" label="GND7"  />
+
+<item itemtype="Resistor" CircId="Ra" mainComp="false" Show_id="true" Show_Val="true" Pos="-656,-360" rotation="90" hflip="1" vflip="1" label="R1" ShowProp="Resistance" Resistance="33 kΩ" />
+
+<item itemtype="Node" CircId="n_dis" mainComp="false" Pos="-656,-328" />
+
+<item itemtype="Resistor" CircId="Rb" mainComp="false" Show_id="true" Show_Val="true" Pos="-656,-296" rotation="90" hflip="1" vflip="1" label="R2" ShowProp="Resistance" Resistance="2.2 kΩ" />
+
+<item itemtype="Node" CircId="n_thr" mainComp="false" Pos="-656,-264" />
+
+<item itemtype="Node" CircId="n_thr2" mainComp="false" Pos="-680,-264" />
+
+<item itemtype="Capacitor" CircId="Ct" mainComp="false" Show_id="true" Show_Val="true" Pos="-656,-232" rotation="90" hflip="1" vflip="1" label="C1" ShowProp="Capacitance" Capacitance="10 nF" Resistance="1 µΩ" InitVolt="0 V" ReaStep="0 ns" />
+
+<item itemtype="Ground" CircId="GND8" mainComp="false" Show_id="false" Show_Val="false" Pos="-656,-192" rotation="0" hflip="1" vflip="1" label="GND8"  />
+
+<item itemtype="Node" CircId="n_v5" mainComp="false" Pos="-608,-392" />
+
+<item itemtype="Mosfet" CircId="Q2" mainComp="false" Show_id="true" Show_Val="false" Pos="-616,-368" rotation="0" hflip="1" vflip="1" label="VT2" P_Channel="false" Depletion="true" RDSon="100 Ω" Threshold="1 V" />
+
+<item itemtype="Node" CircId="n_r1" mainComp="false" Pos="-608,-344" />
+
+<item itemtype="Zener" CircId="DZ" mainComp="false" Show_id="true" Show_Val="true" Pos="-576,-320" rotation="-90" hflip="1" vflip="1" label="VD2" ShowProp="BrkDownV" Model="Zener Default 3.3V" Threshold="0.634767 V" MaxCurrent="1 A" Resistance="0.05 Ω" BrkDownV="3.3 V" SatCurrent="171.435 nA" EmCoef="2" />
+
+<item itemtype="Node" CircId="n_r2" mainComp="false" Pos="-576,-344" />
+
+<item itemtype="Ground" CircId="GND9" mainComp="false" Show_id="false" Show_Val="false" Pos="-576,-272" rotation="0" hflip="1" vflip="1" label="GND9"  />
+
+<item itemtype="Node" CircId="n_r3" mainComp="false" Pos="-520,-344" />
+
+<item itemtype="Potentiometer" CircId="RV" mainComp="false" Show_id="true" Show_Val="true" Pos="-456,-344" rotation="0" hflip="-1" vflip="1" label="RP1 (Uвых)" ShowProp="Resistance" Resistance="10 kΩ" Value_Ohm="4570 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Ground" CircId="GND10" mainComp="false" Show_id="false" Show_Val="false" Pos="-424,-312" rotation="0" hflip="1" vflip="1" label="GND10"  />
+
+<item itemtype="opAmp" CircId="OA" mainComp="false" Show_id="true" Show_Val="false" Pos="-520,-296" rotation="0" hflip="-1" vflip="1" label="DA2" Gain="100000" Out_Imped="1e-09 Ω" Power_Pins="true" Switch_Pins="false" Volt_Pos="5 V" Volt_Neg="0 V" />
+
+<item itemtype="Ground" CircId="GND11" mainComp="false" Show_id="false" Show_Val="false" Pos="-520,-248" rotation="0" hflip="1" vflip="1" label="GND11"  />
+
+<item itemtype="Node" CircId="n_ni" mainComp="false" Pos="-456,-304" />
+
+<item itemtype="Capacitor" CircId="Css" mainComp="false" Show_id="true" Show_Val="true" Pos="-424,-304" rotation="0" hflip="1" vflip="1" label="C5" idLabPos="-8,4" valLabPos="-16,14" ShowProp="Capacitance" Capacitance="22 µF" Resistance="1 µΩ" InitVolt="0 V" ReaStep="0 ns" />
+
+<item itemtype="Ground" CircId="GND12" mainComp="false" Show_id="false" Show_Val="false" Pos="-392,-272" rotation="0" hflip="1" vflip="1" label="GND12"  />
+
+<item itemtype="Node" CircId="n_oa" mainComp="false" Pos="-552,-232" />
+
+<item itemtype="Resistor" CircId="Rc" mainComp="false" Show_id="true" Show_Val="true" Pos="-520,-232" rotation="0" hflip="1" vflip="1" label="R3" ShowProp="Resistance" Resistance="100 kΩ" />
+
+<item itemtype="Capacitor" CircId="Ci" mainComp="false" Show_id="true" Show_Val="true" Pos="-472,-232" rotation="0" hflip="1" vflip="1" label="C4" ShowProp="Capacitance" Capacitance="100 nF" Resistance="1 µΩ" InitVolt="0 V" ReaStep="0 ns" />
+
+<item itemtype="Node" CircId="n_inv" mainComp="false" Pos="-440,-264" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="Vin-outPin" endpinid="n_vin-0" pointList="-828,-504,-800,-504" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="n_vin-1" endpinid="L1-lPin" pointList="-800,-504,-736,-504" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="L1-rPin" endpinid="n_sw-0" pointList="-704,-504,-672,-504" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="n_sw-1" endpinid="Cc-lPin" pointList="-672,-504,-648,-504" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="n_sw-2" endpinid="Q1-Dren" pointList="-672,-504,-672,-472" />
+
+<item itemtype="Connector" uid="Connector-6" startpinid="Q1-Sour" endpinid="GND1-Gnd" pointList="-672,-440,-672,-424" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Cc-rPin" endpinid="n_x-0" pointList="-616,-504,-592,-504" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="n_x-1" endpinid="D1-lPin" pointList="-592,-504,-568,-504" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="n_x-2" endpinid="L2-lPin" pointList="-592,-504,-592,-472" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="L2-rPin" endpinid="GND2-Gnd" pointList="-592,-440,-592,-424" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="D1-rPin" endpinid="n_o1-0" pointList="-536,-504,-504,-504" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="n_o1-1" endpinid="n_o2-0" pointList="-504,-504,-448,-504" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="n_o1-2" endpinid="Co-lPin" pointList="-504,-504,-504,-472" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="Co-rPin" endpinid="GND3-Gnd" pointList="-504,-440,-504,-424" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="n_o2-1" endpinid="n_o3-0" pointList="-448,-504,-392,-504" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="n_o2-2" endpinid="RL-lPin" pointList="-448,-504,-448,-472" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="RL-rPin" endpinid="GND4-Gnd" pointList="-448,-440,-448,-424" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="n_o3-1" endpinid="R1-lPin" pointList="-392,-504,-392,-472" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="n_o3-2" endpinid="VM-lPin" pointList="-392,-504,-336,-504,-336,-536" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="VM-rPin" endpinid="GND5-Gnd" pointList="-320,-536,-296,-536,-296,-512" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="R1-rPin" endpinid="n_fb-0" pointList="-392,-440,-392,-416" />
+
+<item itemtype="Connector" uid="Connector-22" startpinid="n_fb-1" endpinid="R2-lPin" pointList="-392,-416,-392,-392" />
+
+<item itemtype="Connector" uid="Connector-23" startpinid="R2-rPin" endpinid="GND6-Gnd" pointList="-392,-360,-392,-344" />
+
+<item itemtype="Connector" uid="Connector-24" startpinid="n_vin-2" endpinid="n_v2-0" pointList="-800,-504,-800,-392" />
+
+<item itemtype="Connector" uid="Connector-25" startpinid="n_v2-1" endpinid="n_v3-0" pointList="-800,-392,-688,-392" />
+
+<item itemtype="Connector" uid="Connector-26" startpinid="n_v3-1" endpinid="n_v4-0" pointList="-688,-392,-656,-392" />
+
+<item itemtype="Connector" uid="Connector-27" startpinid="n_v3-2" endpinid="U1-ePin7" pointList="-688,-392,-688,-336,-704,-336" />
+
+<item itemtype="Connector" uid="Connector-28" startpinid="n_v2-2" endpinid="U1-ePin3" pointList="-800,-392,-800,-312,-752,-312" />
+
+<item itemtype="Connector" uid="Connector-29" startpinid="U1-ePin2" endpinid="Q1-Gate" pointList="-752,-320,-776,-320,-776,-456,-696,-456" />
+
+<item itemtype="Connector" uid="Connector-30" startpinid="U1-ePin0" endpinid="GND7-Gnd" pointList="-752,-336,-760,-336,-760,-368,-728,-368" />
+
+<item itemtype="Connector" uid="Connector-31" startpinid="n_v4-1" endpinid="Ra-lPin" pointList="-656,-392,-656,-376" />
+
+<item itemtype="Connector" uid="Connector-32" startpinid="Ra-rPin" endpinid="n_dis-0" pointList="-656,-344,-656,-328" />
+
+<item itemtype="Connector" uid="Connector-33" startpinid="U1-ePin6" endpinid="n_dis-1" pointList="-704,-328,-656,-328" />
+
+<item itemtype="Connector" uid="Connector-34" startpinid="n_dis-2" endpinid="Rb-lPin" pointList="-656,-328,-656,-312" />
+
+<item itemtype="Connector" uid="Connector-35" startpinid="Rb-rPin" endpinid="n_thr-0" pointList="-656,-280,-656,-264" />
+
+<item itemtype="Connector" uid="Connector-36" startpinid="n_thr-1" endpinid="n_thr2-0" pointList="-656,-264,-680,-264" />
+
+<item itemtype="Connector" uid="Connector-37" startpinid="U1-ePin5" endpinid="n_thr2-1" pointList="-704,-320,-680,-320,-680,-264" />
+
+<item itemtype="Connector" uid="Connector-38" startpinid="n_thr2-2" endpinid="U1-ePin1" pointList="-680,-264,-680,-248,-768,-248,-768,-328,-752,-328" />
+
+<item itemtype="Connector" uid="Connector-39" startpinid="n_thr-2" endpinid="Ct-lPin" pointList="-656,-264,-656,-248" />
+
+<item itemtype="Connector" uid="Connector-40" startpinid="Ct-rPin" endpinid="GND8-Gnd" pointList="-656,-216,-656,-208" />
+
+<item itemtype="Connector" uid="Connector-41" startpinid="n_v4-2" endpinid="n_v5-0" pointList="-656,-392,-608,-392" />
+
+<item itemtype="Connector" uid="Connector-42" startpinid="n_v5-1" endpinid="Q2-Dren" pointList="-608,-392,-608,-384" />
+
+<item itemtype="Connector" uid="Connector-43" startpinid="Q2-Sour" endpinid="n_r1-0" pointList="-608,-352,-608,-344" />
+
+<item itemtype="Connector" uid="Connector-44" startpinid="Q2-Gate" endpinid="n_r1-1" pointList="-632,-368,-632,-344,-608,-344" />
+
+<item itemtype="Connector" uid="Connector-45" startpinid="n_r1-2" endpinid="n_r2-0" pointList="-608,-344,-576,-344" />
+
+<item itemtype="Connector" uid="Connector-46" startpinid="n_r2-1" endpinid="DZ-rPin" pointList="-576,-344,-576,-336" />
+
+<item itemtype="Connector" uid="Connector-47" startpinid="DZ-lPin" endpinid="GND9-Gnd" pointList="-576,-304,-576,-288" />
+
+<item itemtype="Connector" uid="Connector-48" startpinid="n_r2-2" endpinid="n_r3-0" pointList="-576,-344,-520,-344" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="n_r3-1" endpinid="RV-PinB" pointList="-520,-344,-472,-344" />
+
+<item itemtype="Connector" uid="Connector-50" startpinid="RV-PinA" endpinid="GND10-Gnd" pointList="-440,-344,-424,-344,-424,-328" />
+
+<item itemtype="Connector" uid="Connector-51" startpinid="n_r3-2" endpinid="OA-powerPos" pointList="-520,-344,-520,-312" />
+
+<item itemtype="Connector" uid="Connector-52" startpinid="OA-powerNeg" endpinid="GND11-Gnd" pointList="-520,-280,-520,-264" />
+
+<item itemtype="Connector" uid="Connector-53" startpinid="RV-PinM" endpinid="n_ni-0" pointList="-456,-328,-456,-304" />
+
+<item itemtype="Connector" uid="Connector-54" startpinid="n_ni-1" endpinid="OA-inputNinv" pointList="-456,-304,-496,-304" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="n_ni-2" endpinid="Css-lPin" pointList="-456,-304,-440,-304" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Css-rPin" endpinid="GND12-Gnd" pointList="-408,-304,-392,-304,-392,-288" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="OA-output" endpinid="n_oa-0" pointList="-544,-296,-552,-296,-552,-232" />
+
+<item itemtype="Connector" uid="Connector-58" startpinid="n_oa-1" endpinid="U1-ePin4" pointList="-552,-232,-552,-176,-696,-176,-696,-312,-704,-312" />
+
+<item itemtype="Connector" uid="Connector-59" startpinid="n_oa-2" endpinid="Rc-lPin" pointList="-552,-232,-536,-232" />
+
+<item itemtype="Connector" uid="Connector-60" startpinid="Rc-rPin" endpinid="Ci-lPin" pointList="-504,-232,-488,-232" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Ci-rPin" endpinid="n_inv-0" pointList="-456,-232,-440,-232,-440,-264" />
+
+<item itemtype="Connector" uid="Connector-62" startpinid="n_inv-1" endpinid="OA-inputInv" pointList="-440,-264,-440,-288,-496,-288" />
+
+<item itemtype="Connector" uid="Connector-63" startpinid="n_fb-2" endpinid="n_inv-2" pointList="-392,-416,-360,-416,-360,-264,-440,-264" />
+
+</circuit>
